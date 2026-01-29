@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Geo Solutions Garfagnana",
+  "description": "Sito istituzionale e tecnico per Geo Solutions Garfagnana S.R.L., specializzati in lavori in fune, ingegneria naturalistica e difesa del suolo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
